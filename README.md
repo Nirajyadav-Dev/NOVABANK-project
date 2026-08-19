@@ -10,7 +10,8 @@ The repository is in its discovery and bootstrap phase. Engineering guidance and
 
 - [Agent instructions](AGENTS.md)
 - [Product discovery](docs/PRODUCT.md)
-- [Architecture baseline](docs/ARCHITECTURE.md)
+- [Finalized architecture](docs/ARCHITECTURE.md)
+- [Product roadmap and requirements](docs/REQUIREMENTS.md)
 - [Development workflow](docs/DEVELOPMENT.md)
 
 ## Start here
